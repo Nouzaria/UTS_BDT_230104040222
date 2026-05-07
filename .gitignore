@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Output parquet (opsional, tergantung mau di-push atau tidak)
+# output/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Parquet temp files
+*.crc
+_SUCCESS
